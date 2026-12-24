@@ -2,7 +2,7 @@
   <img src="https://port21.com/assets/KDBDashboard/KDBDashboard1.png" alt="KDB Dashboard" width="480">
 </p>
 
-<h1 align="center">KDB Dashboard!</h1>
+<h1 align="center">KDB Dashboard</h1>
 
 <p align="center">
   Your day, your photos, and the weather. All on your TV.<br>
