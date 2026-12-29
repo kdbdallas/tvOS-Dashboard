@@ -151,6 +151,7 @@ Config/
 
 The app follows MVVM. Each service is a `@MainActor` `ObservableObject` that publishes state to SwiftUI views and refreshes itself on a `Task.sleep` loop.
 
+
 ## Privacy
 
 KDB Dashboard has no servers and no analytics. Calendar events, photos, and weather are fetched directly from Google, Apple, and iCloud on the Apple TV and aren't sent anywhere else. Credentials live in the device Keychain, and settings live in `UserDefaults`.
